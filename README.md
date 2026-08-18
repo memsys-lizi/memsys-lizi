@@ -31,10 +31,11 @@ I'm a developer who enjoys building mods, tools, and services around **A Dance o
 
 | Project | Description |
 | --- | --- |
+| [ADOFAIOnlineMod](https://github.com/memsys-lizi/ADOFAIOnlineMod) | An ADOFAI online mod project |
 | [BepInExModManager](https://github.com/memsys-lizi/BepInExModManager) | A Unity BepInEx mod manager |
-| [ADOFAIOnline](https://github.com/memsys-lizi/ADOFAIOnline) | An ADOFAI online-related project |
-| [ADOFAIMusicBox](https://github.com/memsys-lizi/ADOFAIMusicBox) | A Rust-based ADOFAI music project |
-| [ADOFAIRipper](https://github.com/memsys-lizi/ADOFAIRipper) | An ADOFAI-related personal project |
+| [ADOFAIOnline-ServerOpenSource](https://github.com/memsys-lizi/ADOFAIOnline-ServerOpenSource) | Open-source server code for ADOFAIOnline |
+| [RD.ChartRendering](https://github.com/memsys-lizi/RD.ChartRendering) | Chart rendering tools for RhythmDoctor |
+| [ADOFATools-FGVer](https://github.com/memsys-lizi/ADOFATools-FGVer) | A collection of tools for ADOFAI |
 | [Agent-Skills](https://github.com/memsys-lizi/Agent-Skills) | Experiments and tools for agent workflows |
 
 ## Tech stack
