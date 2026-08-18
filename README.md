@@ -57,12 +57,6 @@ I'm a developer who enjoys building mods, tools, and services around **A Dance o
 
 <div align="center">
 
-<img height="165" src="https://streak-stats.demolab.com?user=memsys-lizi&theme=default&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
-<div align="center">
-
 <sub>Thanks for stopping by — feel free to explore my repositories.</sub>
 
 </div>
