@@ -51,8 +51,13 @@ I'm a developer who enjoys building mods, tools, and services around **A Dance o
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=memsys-lizi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=memsys-lizi&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=memsys-lizi&theme=github" alt="GitHub profile summary" />
+
+</div>
+
+<div align="center">
+
+<img height="165" src="https://streak-stats.demolab.com?user=memsys-lizi&theme=default&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
